@@ -1,0 +1,5 @@
+{
+  "name": "Asky AI Chatbot",
+  "description": "A modern, responsive AI chatbot powered by Gemini, featuring voice input, text-to-speech, and chat history.",
+  "requestFramePermissions": ["microphone"]
+}
